@@ -1,0 +1,5 @@
+Upload alle HTML-bestanden uit deze map rechtstreeks naar de hoofdmap (root) van je bestaande GitHub-repository.
+GitHub: Add file > Upload files > selecteer de bestanden > Commit changes.
+Voeg ze toe naast index.html, niet in een nieuwe map.
+Let op: voeg zelf een echt contactadres toe aan contact.html voordat je de site breed promoot.
+Deze extra pagina's bevatten geen affiliate-links; voeg die pas toe nadat Awin of een andere partner je heeft goedgekeurd.
