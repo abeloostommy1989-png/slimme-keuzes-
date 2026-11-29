@@ -1,0 +1,27 @@
+SLIMME KEUZES — STARTPAKKET
+
+Wat zit erin?
+- index.html: startpagina
+- drie praktische artikelpagina's
+- privacy.html en affiliate-disclaimer.html (voorlopige teksten)
+
+BELANGRIJK
+Er staan nog geen actieve affiliate-links, advertentiecodes of betaalde diensten in.
+Er is dus nog geen inkomstenbron actief. Affiliateprogramma's moeten eerst jouw aanvraag goedkeuren. Inkomsten zijn nooit gegarandeerd; bezoekers en vertrouwen opbouwen kost tijd.
+
+Gratis online zetten met GitHub Pages
+1. Maak gratis een account op https://github.com/
+2. Maak een nieuwe publieke repository, bijvoorbeeld 'slimme-keuzes'.
+3. Upload alle bestanden uit deze map naar de repository.
+4. Open Settings → Pages.
+5. Kies 'Deploy from a branch', selecteer 'main' en '/ (root)', en sla op.
+6. GitHub toont daarna het gratis webadres van je site.
+
+Voor inkomsten later
+1. Kies partnerprogramma's die Belgische bezoekers mogen bedienen en waarvan de voorwaarden bij de inhoud passen.
+2. Vraag zelf goedkeuring aan; accepteer geen programma dat vooraf betaling vraagt.
+3. Vervang alleen de bedoelde tekstlinks door jouw persoonlijke partnerlinks.
+4. Vermeld commerciële links duidelijk en werk privacy/cookie-informatie bij zodra je tracking of advertentietechnologie toevoegt.
+
+Onderhoud
+Publiceer regelmatig nuttige, originele gidsen en controleer prijzen/voorwaarden. Een statische website kan technisch online blijven zonder dagelijks werk, maar verkeer, inhoud, partnergoedkeuring en inkomsten zijn niet volledig automatisch.
